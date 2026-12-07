@@ -1,0 +1,21 @@
+@import './base.css';
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow: auto;
+  background: #e8eddf;
+  color: #45513d;
+  font-family: 'Trebuchet MS', sans-serif;
+  user-select: none;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 20px;
+}
